@@ -1,0 +1,17 @@
+{
+  "name": "doc-onboarding-runbook-new-hires",
+  "displayName": "Building Self-Serve Engineering and Team Onboarding Handbooks (Xây dựng sổ tay Onboarding và Runbook tự phục vụ cho nhân sự mới)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-onboarding-runbook-new-hires",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Building Self-Serve Engineering and Team Onboarding Handbooks | Xây dựng sổ tay Onboarding và Runbook tự phục vụ cho nhân sự mới - Thiết lập sổ tay onboarding tự phục vụ và runbook",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-onboarding-runbook-new-hires (Xây dựng sổ tay Onboarding và Runbook tự phục vụ cho nhân sự mới) to my current task",
+    "Validate inputs and checklist for doc-onboarding-runbook-new-hires"
+  ]
+}
